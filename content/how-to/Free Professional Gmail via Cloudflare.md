@@ -4,6 +4,9 @@ tags:
   - how-to
 ---
 
+>[!warning] Sunset Notice (January 2027)
+> Google is discontinuing Gmail's **Send mail as** support for third-party (non-Google) email addresses in **January 2027**, and new setups are already restricted[^5]. Cloudflare Email Routing will still forward incoming mail to your Gmail inbox, but sending from your custom domain through Gmail via `smtp.gmail.com` will stop working unless you use Google Workspace or a separate mail client.
+
 Purchasing a domain such as `yourcompany.com` does not include the ability for you to send and receive emails. Typical email hosting offerings throw a `$x/user/month` fee or something like an Office 365 subscription on top of your domain registration. This #how-to will help you connect your Gmail account with your domain via Cloudflare to avoid yet another subscription.
 
 ## Prerequisites
@@ -53,3 +56,5 @@ You'll receive a confirmation email from the Gmail Team. Verify by clicking on t
 [^3]: https://support.google.com/accounts/answer/185839?hl=en&co=GENIE.Platform%3DDesktop
 
 [^4]: https://support.google.com/mail/answer/185833?hl=en&sjid=4109086082113104851-NC
+
+[^5]: https://support.google.com/mail/answer/17101213
