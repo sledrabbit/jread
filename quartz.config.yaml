@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default
+configuration:
+  pageTitle: jread
+  baseUrl: jread.me
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      defaultDateType: created
+      priority:
+        - frontmatter
+        - filesystem
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/tag-list"
+    enabled: true
+    layout:
+      condition: not-index
+  - source: "@quartz-community/footer"
+    enabled: false
